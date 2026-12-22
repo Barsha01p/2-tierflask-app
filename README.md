@@ -12,5 +12,4 @@ Project Structure -
 ├── docker-compose.yml
 ├── Jenkinsfile
 ├── requirements.txt
-├── .env.example
 └── README.md
