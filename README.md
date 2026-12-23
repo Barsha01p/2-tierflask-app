@@ -9,9 +9,9 @@ Project Structure -
 2-tierflask-app
 ├── app.py
 ├── Dockerfile
+├── requirements.txt
 ├── docker-compose.yml
 ├── Jenkinsfile
-├── requirements.txt
 └── README.md
 
 ## Prerequisites
@@ -31,3 +31,11 @@ git --version
 docker --version
 docker compose version
 
+- Create the Python application and dependency files in the project root directory. These files will be packaged inside the Docker image during     the build process.
+- Once the application code is ready, we use a `Dockerfile` to package the Flask app into a lightweight image and `docker-compose.yml` to pull      the database image and run both services in separate, connected containers.
+- Run the following commands to  build the Flask image, pull the latest MySQL image, and launch both containers in the background.
+    
+    ```bash
+    docker-compose up -d ---> creates the containers 
+    docker ps ---> check if both the container are created and running fine
+    ```
