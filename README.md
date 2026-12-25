@@ -32,6 +32,8 @@ docker --version
 docker compose version
 ```
 
+```
+
 - Create the Python application and dependency files in the project root directory. These files will be packaged inside the Docker image during     the build process.
 - Once the application code is ready, we use a `Dockerfile` to package the Flask app into a lightweight image and `docker-compose.yml` to pull      the database image and run both services in separate, connected containers.
 - Run the following commands to  build the Flask image, pull the latest MySQL image, and launch both containers in the background.
@@ -40,3 +42,7 @@ docker compose version
 docker compose up
 docker ps
 ```
+
+- Check if both the containers are running fine.
+
+- 
