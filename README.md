@@ -32,12 +32,12 @@ docker --version
 docker compose version
 ```
 
-```
 
 - Create the Python application and dependency files in the project root directory. These files will be packaged inside the Docker image during     the build process.
 - Once the application code is ready, we use a `Dockerfile` to package the Flask app into a lightweight image and `docker-compose.yml` to pull      the database image and run both services in separate, connected containers.
 - Run the following commands to  build the Flask image, pull the latest MySQL image, and launch both containers in the background.
-    
+```
+
 ```bash
 docker compose up
 docker ps
@@ -45,4 +45,35 @@ docker ps
 
 - Check if both the containers are running fine.
 
-- 
+- Verify Jenkins is present in the server, if not , install and enable the service.
+
+1.Install JAVA
+
+```bash
+sudo apt update
+sudo apt install -y fontconfig openjdk-21-jdk
+java -version
+```
+
+2.Add the Jenkins LTS Repository and Install
+
+```bash
+sudo apt update
+sudo apt install -y jenkins
+```
+3. Start and Enable the Service
+
+```bash
+sudo systemctl enable --now jenkins
+sudo systemctl status jenkins
+```  
+4.Unlock and Finish Setup
+
+4.1. Grab the initial admin password:bash
+```bash
+sudo cat /var/lib/jenkins/secrets/initialAdminPassword
+```
+
+- Open http://<your-server-ip>:8080 (or http://localhost:8080 locally).
+- Paste the password, choose Install suggested plugins, and create your first admin user.
+
