@@ -35,7 +35,7 @@ docker compose version
 - Once the application code is ready, we use a `Dockerfile` to package the Flask app into a lightweight image and `docker-compose.yml` to pull      the database image and run both services in separate, connected containers.
 - Run the following commands to  build the Flask image, pull the latest MySQL image, and launch both containers in the background.
     
-    ```bash
-    docker-compose up -d ---> creates the containers 
-    docker ps ---> check if both the container are created and running fine
-    ```
+```bash
+docker-compose up -d ---> creates the containers 
+docker ps ---> check if both the container are created and running fine
+```
